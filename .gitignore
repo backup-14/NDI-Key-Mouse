@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+env/
+*.egg-info/
+.eggs/
+dist/
+build/
+*.spec
+
+# Release artifacts
+release/
+
+# IDE / OS
+.vscode/
+.idea/
+*.swa
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
